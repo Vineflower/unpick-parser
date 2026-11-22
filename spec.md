@@ -160,7 +160,7 @@ Whitespace is not part of the token stream unless it is part of the `<Indent>` t
 - Wildcard field expressions resolve to a list of matching fields in the class specified by the expression. Unpick implementations shall behave as if a separate group constant existed for each resolved field, identical to the original except with the wildcard replaced by the specific field.
     - This implies that it is an error for any of these expressions to evaluate to the same value as each other (or any other expression in the group with the same scope).
     - If the data type is specified in the field expression, then a field is matching if its data type is equal to the specified type, its staticness matches the staticness of this field expression (static unless the `:instance` suffix is present), is `final`, and is assigned to a compile-time constant (JLS §15.28).
-    - If the data type is not specified in the field expression, then a field is matching if its data type is equal to the group data type, or is convertible to it via widening primitive conversion (JLS §5.1.2), and its staticness matches the staticness of this field expression (static unless the `:instance` suffix is present).
+    - If the data type is not specified in the field expression, then a field is matching if its data type is equal to the group data type, or is convertible to it via widening primitive conversion (JLS §5.1.2), and its staticness matches the staticness of this field expression (static unless the `:instance` suffix is present), is `final`, and is assigned to a compile-time constant (JLS §15.28).
 - No more than one wildcard field expression is allowed per group constant.
 #### Targets
 - Target method parameters are indexed starting from 0.
